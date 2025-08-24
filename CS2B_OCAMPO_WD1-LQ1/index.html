@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><!--this line of code defines that that the language of the website is english-->
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+        <meta name="viewport" content="width=device-width, initial-scaled=1.0" /><!--this line of code makes sure that the website is responsive/flexible-->
+        <title>Slapsoil Resto</title><!--This line of code is visible in the web pages tab-->
+        <link rel="icon" type="ico" href="rsc/favicon/resto_favicon.ico.ico"><!--this line of code adds a favicon to the website, seen beside the title element-->
+        <img src="rsc/img/banner.jpeg" alt="banner po ito" width="100%"><!--this line of code adds a banner image to the webpage, which in this case a photo with my resto name-->
+        <!--the internal style makes sure that the nav element is displayed the correct way, 
+        the first nav makes sure the line of code has a background color of blue.
+        the nav a makes sure that the content inside the <a> tag is color white.
+        The third one which has the homver attribute makes sure that when you
+         put your cursor on the text it changes color to black
+        -->
+        <style>
+            nav {
+                background-color: blue;
+                padding: 10px;
+                text-align: center;;
+            }
+            nav a {
+                margin: 0 15px;
+                text-decoration: none;
+                color: white;
+                font-weight: bold;
+            }
+            nav a:hover {
+                color: black;
+            } 
+        </style>
+    </head>
+<body>
+    <nav><!--this line of code creates a navigation bar with links to different pages of the website,
+        in this case the shop info(shop_information.html), shop gallery(shop_gallery.html), home(index.html), and the footer(footer.html)-->
+        <a href="index.html">Home</a> |
+        <a href="shop_information.html">Shop Information</a> |
+        <a href="shop_gallery.html">Shop Gallery</a> |
+        <a href="footer.html">Footer</a>
+    </nav>
+</body>
+</html>

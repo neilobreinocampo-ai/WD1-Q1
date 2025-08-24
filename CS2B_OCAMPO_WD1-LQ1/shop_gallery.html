@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+        <meta name="viewport" content="width=device-width, initial-scaled=1.0" />
+        <title>Slapsoil Resto - Shop Information</title>
+        <link rel="icon" type="ico" href="rsc/favicon/resto_favicon.ico.ico">
+        <!--the internal style makes sure that the table, th, td, and img elements are displayed the correct way-->
+         <!--the td makes sure that the text inside the table data is aligned to center, it also has a border of 3px solid black and a border radius of 5px
+         the th makes sure that the text inside the table heading is aligned to center, it also has a border of 3px solid black, a background color of lightblue
+         and a border radius of 5px
+         lastly the img makes sure that the image has a border of 3px solid black and margin or the space of the border of the elements to the borders outside -->       
+        <style> 
+         td {
+            text-align: center;
+            border: 3px solid black;
+            border-radius: 5px;
+         }
+         th {
+            text-align: center;
+            border: 3px solid black;
+            background-color: lightblue;
+            border-radius: 5px;
+         }
+         img {
+            border: 3px solid black;
+            margin: 10px;
+         }
+        </style>
+    </head>
+    <body>
+          <div>
+       <table style="width: 100%;"><!--the table element makes sure that the images are displayed in a grid format, 
+        the inline style makes sure that the width of the table takes the whole screen width-->
+        <tr><!--this row are gonna contain the headings-->
+            <th>Beef</th>
+            <th>Golden Burger</th>
+            <th>Century Soup</th>
+            <th>Garlic Bird Oyadokon</th>
+        </tr>
+        <tr><!--this row is gonna contain the images and descriptions-->
+            <td><img src="rsc/img/beef.jpg.jpeg" alt="Beef po ito" width="200px" height="200px"><!--the table datas contains the image element which 
+                has the src attribute that contains the link or path of the image, it also has the alt attribute that is very important in web pages because
+                if ever for some reason your images do not display that can be due to slow internet or wrong code in the src attribute, the text in the 
+                alt displays, in addition we have the width and height attribute.
+                Inside the img attribute I put the description of the foods with the use of <p> tag, lastly the button tag that transforms the text inside it 
+                    a clickable text but not functional, meaning you are not redirected to another page-->
+                <p>This food gives you the strength <br> to confess to your crush</p><p><b>$500</b></p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/burger.jpg.jpeg" alt="Burger ka sa akin" width="200px" height="200px">
+                <p>The meat used is carefully <br> cooked to perfection</p><p><b>$543</b></p><p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/Century_Soup.jpg.jpeg" alt="100 year soup" width="200px" height="200px">
+                <p>This soup is prepared for 100years, <br>it contains many healing abilities</p><p><b>$1.6m</b></p><p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/garlic_bird_oyadokon.jpg.jpeg" alt="Ibon na ginisa sa bawang" width="200px" height="200px">
+                <p>The bird was caught by 100 hunters, cooked by 100 chefs</p><p><b>$500,000</b></p><p><button>Buy Now</button></p></td> 
+        </tr>
+        <tr><!--this row are gonna contain the headings-->
+            <th>Lobster</th>
+            <th>Macarons</th>
+            <th>Seafood Boil</th>
+            <th>Snails</th>
+        </tr>
+        <tr><!--this is gonna contain the images and the descriptions-->
+            <td><img src="rsc/img/lobster.jpg.jpeg" alt="She's inlove with the lobster" width="200px" height="200px">
+                <p>This food was caught in the <br>trenches of the bermuda triangle</p><p><b>$7,000</b></p><p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/macarons.jpg.jpeg" alt="Macaroons 5" width="200px" height="200px">
+                <p>This food have a crispy shell that <br>gives way to a soft interior</p><p><b>$49</b></p><p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/seafood_boil.jpg.jpeg" alt="Pinakuluang Lamang Dagat" width="200px" height="200px">
+                <p>This food is reach with ocean flavor, salty and tasty</p><p><b>$400</b></p><p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/snails.jpg.jpeg" alt="Gary" width="200px" height="200px">
+                <p>This food has a weird but <br>good taste, chewy and good</p><p><b>$200</b></p><p><button>Buy Now</button></p></td>
+        </tr>
+    
+        <tr><!--this row is gonna contain the headings and descriptions-->
+            <th>sturgeon Caviar</th>
+            <th>Sushi</th>
+            <th>Truffle</th>
+            <th>Wagyu Beef</th>
+        </tr>
+        <tr>
+            <td><img src="rsc/img/sturgeon_caviar.jpg.jpeg" alt="Caviar" width="200px" height="200px">
+                <p>Sturgeon fish takes 8 years to mature, so don't waste it</p><p><b>$65</b></p><p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/sushi.jpg.jpeg" alt="Sushi ng puso mo('waley')" width="200px" height="200px">
+                <p>This food is realy good, the taste of Japan</p><p><b>$50</b></p><p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/truffle.jpg.jpeg" alt="Truffle??" width="200px" height="200px">
+                <p>Truffle is a very rare type of fungus, used in expensive dishes</p><p><b>$200</b></p><p><button>Buy Now</button></p></td>
+            <td><img src="rsc/img/Wagyu-Beef.jpg.jpeg" alt="Wagyu A5('Pampered Cow')" width="200px" height="200px">
+                <p>The cow was eating the best grass in the world</p><p><b>$407</b></p><p><button>Buy Now</button></p></td> 
+        </tr>
+       </table>
+    </div>
+
+    </body>
+</html>
